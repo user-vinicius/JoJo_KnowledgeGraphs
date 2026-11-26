@@ -1,0 +1,3570 @@
+{
+  "metadados": {
+    "titulo": "Knowledge Graph de JoJo's Bizarre Adventure (Partes 1 a 6)",
+    "versao": "1.0",
+    "observacao": "Atributos A-E dos Stands são subjetivos e variam entre mangá e anime."
+  },
+  "nos": [
+    {
+      "id": "parte_1",
+      "tipo": "Parte",
+      "propriedades": {
+        "nome": "Phantom Blood",
+        "numero": 1,
+        "ano_publicacao": 1987,
+        "ano_historia": 1888
+      }
+    },
+    {
+      "id": "parte_2",
+      "tipo": "Parte",
+      "propriedades": {
+        "nome": "Battle Tendency",
+        "numero": 2,
+        "ano_publicacao": 1987,
+        "ano_historia": 1938
+      }
+    },
+    {
+      "id": "parte_3",
+      "tipo": "Parte",
+      "propriedades": {
+        "nome": "Stardust Crusaders",
+        "numero": 3,
+        "ano_publicacao": 1989,
+        "ano_historia": 1989
+      }
+    },
+    {
+      "id": "parte_4",
+      "tipo": "Parte",
+      "propriedades": {
+        "nome": "Diamond Is Unbreakable",
+        "numero": 4,
+        "ano_publicacao": 1992,
+        "ano_historia": 1999
+      }
+    },
+    {
+      "id": "parte_5",
+      "tipo": "Parte",
+      "propriedades": {
+        "nome": "Golden Wind (Vento Áureo)",
+        "numero": 5,
+        "ano_publicacao": 1995,
+        "ano_historia": 2001
+      }
+    },
+    {
+      "id": "parte_6",
+      "tipo": "Parte",
+      "propriedades": {
+        "nome": "Stone Ocean",
+        "numero": 6,
+        "ano_publicacao": 2000,
+        "ano_historia": 2012
+      }
+    },
+    {
+      "id": "inglaterra",
+      "tipo": "Lugar",
+      "propriedades": {
+        "nome": "Inglaterra",
+        "pais": "Reino Unido"
+      }
+    },
+    {
+      "id": "nova_york",
+      "tipo": "Lugar",
+      "propriedades": {
+        "nome": "Nova York",
+        "pais": "Estados Unidos"
+      }
+    },
+    {
+      "id": "egito",
+      "tipo": "Lugar",
+      "propriedades": {
+        "nome": "Egito",
+        "pais": "Egito"
+      }
+    },
+    {
+      "id": "morioh",
+      "tipo": "Lugar",
+      "propriedades": {
+        "nome": "Morioh",
+        "pais": "Japão (cidade fictícia)"
+      }
+    },
+    {
+      "id": "napoles",
+      "tipo": "Lugar",
+      "propriedades": {
+        "nome": "Nápoles",
+        "pais": "Itália"
+      }
+    },
+    {
+      "id": "prisao_green_dolphin",
+      "tipo": "Lugar",
+      "propriedades": {
+        "nome": "Prisão Green Dolphin",
+        "pais": "Estados Unidos"
+      }
+    },
+    {
+      "id": "jonathan_joestar",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Jonathan Joestar",
+        "especie": "usuário de Hamon",
+        "nomes_alternativos": [
+          "JoJo",
+          "Jonathan"
+        ]
+      }
+    },
+    {
+      "id": "george_joestar_ii",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "George Joestar II",
+        "especie": "humano"
+      }
+    },
+    {
+      "id": "dio_brando",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Dio Brando",
+        "especie": "vampiro",
+        "nomes_alternativos": [
+          "DIO",
+          "Dio"
+        ]
+      }
+    },
+    {
+      "id": "erina_pendleton",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Erina Pendleton",
+        "especie": "humano",
+        "nomes_alternativos": [
+          "Erina Joestar"
+        ]
+      }
+    },
+    {
+      "id": "will_zeppeli",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Will A. Zeppeli",
+        "especie": "usuário de Hamon",
+        "nomes_alternativos": [
+          "Zeppeli",
+          "Mestre Zeppeli"
+        ]
+      }
+    },
+    {
+      "id": "robert_speedwagon",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Robert E. O. Speedwagon",
+        "especie": "humano",
+        "nomes_alternativos": [
+          "Speedwagon"
+        ]
+      }
+    },
+    {
+      "id": "joseph_joestar",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Joseph Joestar",
+        "especie": "usuário de Hamon",
+        "nomes_alternativos": [
+          "JoJo",
+          "Joseph"
+        ]
+      }
+    },
+    {
+      "id": "suzi_q",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Suzi Q",
+        "especie": "humano",
+        "nomes_alternativos": [
+          "Suzie Q"
+        ]
+      }
+    },
+    {
+      "id": "lisa_lisa",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Lisa Lisa",
+        "especie": "usuário de Hamon",
+        "nomes_alternativos": [
+          "Elizabeth Joestar"
+        ]
+      }
+    },
+    {
+      "id": "caesar_zeppeli",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Caesar Anthonio Zeppeli",
+        "especie": "usuário de Hamon",
+        "nomes_alternativos": [
+          "Caesar"
+        ]
+      }
+    },
+    {
+      "id": "kars",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Kars",
+        "especie": "Homem do Pilar"
+      }
+    },
+    {
+      "id": "jotaro_kujo",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Jotaro Kujo",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "JoJo",
+          "Jotaro"
+        ]
+      }
+    },
+    {
+      "id": "holly_kujo",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Holly Kujo",
+        "especie": "humano"
+      }
+    },
+    {
+      "id": "noriaki_kakyoin",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Noriaki Kakyoin",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Kakyoin"
+        ]
+      }
+    },
+    {
+      "id": "jean_pierre_polnareff",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Jean Pierre Polnareff",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Polnareff",
+          "J. P. Polnareff"
+        ]
+      }
+    },
+    {
+      "id": "muhammad_avdol",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Muhammad Avdol",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Avdol",
+          "Mohammed Avdol"
+        ]
+      }
+    },
+    {
+      "id": "iggy",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Iggy",
+        "especie": "cão usuário de Stand"
+      }
+    },
+    {
+      "id": "vanilla_ice",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Vanilla Ice",
+        "especie": "vampiro e usuário de Stand"
+      }
+    },
+    {
+      "id": "hol_horse",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Hol Horse",
+        "especie": "usuário de Stand"
+      }
+    },
+    {
+      "id": "josuke_higashikata",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Josuke Higashikata",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "JoJo",
+          "Josuke"
+        ]
+      }
+    },
+    {
+      "id": "okuyasu_nijimura",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Okuyasu Nijimura",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Okuyasu"
+        ]
+      }
+    },
+    {
+      "id": "rohan_kishibe",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Rohan Kishibe",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Rohan"
+        ]
+      }
+    },
+    {
+      "id": "yoshikage_kira",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Yoshikage Kira",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Kira"
+        ]
+      }
+    },
+    {
+      "id": "koichi_hirose",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Koichi Hirose",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Koichi"
+        ]
+      }
+    },
+    {
+      "id": "yukako_yamagishi",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Yukako Yamagishi",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Yukako"
+        ]
+      }
+    },
+    {
+      "id": "keicho_nijimura",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Keicho Nijimura",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Keicho"
+        ]
+      }
+    },
+    {
+      "id": "shigechi_harada",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Shigechi Harada",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Shigechi"
+        ]
+      }
+    },
+    {
+      "id": "giorno_giovanna",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Giorno Giovanna",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "JoJo",
+          "Gio Gio",
+          "Giorno"
+        ]
+      }
+    },
+    {
+      "id": "bruno_bucciarati",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Bruno Bucciarati",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Bucciarati"
+        ]
+      }
+    },
+    {
+      "id": "leone_abbacchio",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Leone Abbacchio",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Abbacchio"
+        ]
+      }
+    },
+    {
+      "id": "guido_mista",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Guido Mista",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Mista"
+        ]
+      }
+    },
+    {
+      "id": "narancia_ghirga",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Narancia Ghirga",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Narancia"
+        ]
+      }
+    },
+    {
+      "id": "pannacotta_fugo",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Pannacotta Fugo",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Fugo"
+        ]
+      }
+    },
+    {
+      "id": "trish_una",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Trish Una",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Trish"
+        ]
+      }
+    },
+    {
+      "id": "diavolo",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Diavolo",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Doppio",
+          "Diavolo/Doppio"
+        ]
+      }
+    },
+    {
+      "id": "risotto_nero",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Risotto Nero",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Risotto"
+        ]
+      }
+    },
+    {
+      "id": "ghiaccio",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Ghiaccio",
+        "especie": "usuário de Stand"
+      }
+    },
+    {
+      "id": "jolyne_cujoh",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Jolyne Cujoh",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "JoJo",
+          "Jolyne"
+        ]
+      }
+    },
+    {
+      "id": "enrico_pucci",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Enrico Pucci",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Pucci",
+          "Padre Pucci"
+        ]
+      }
+    },
+    {
+      "id": "ermes_costello",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Ermes Costello",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Ermes"
+        ]
+      }
+    },
+    {
+      "id": "narciso_anasui",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Narciso Anasui",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Anasui"
+        ]
+      }
+    },
+    {
+      "id": "weather_report_personagem",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Weather Report",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Domenico Pucci",
+          "Weather"
+        ]
+      }
+    },
+    {
+      "id": "foo_fighters_personagem",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Foo Fighters",
+        "especie": "colônia de plâncton (usuário de Stand)",
+        "nomes_alternativos": [
+          "F.F.",
+          "FF"
+        ]
+      }
+    },
+    {
+      "id": "emporio_alnino",
+      "tipo": "Personagem",
+      "propriedades": {
+        "nome": "Emporio Alnino",
+        "especie": "usuário de Stand",
+        "nomes_alternativos": [
+          "Emporio"
+        ]
+      }
+    },
+    {
+      "id": "star_platinum",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Star Platinum",
+        "parte_estreia": 3,
+        "poder": "A",
+        "velocidade": "A",
+        "alcance": "C",
+        "durabilidade": "A",
+        "precisao": "A",
+        "potencial": "A",
+        "inspiracao": "The Star (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô",
+        "forma_evoluida": "Star Platinum: The World"
+      }
+    },
+    {
+      "id": "the_world",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "The World",
+        "parte_estreia": 3,
+        "poder": "A",
+        "velocidade": "A",
+        "alcance": "C",
+        "durabilidade": "A",
+        "precisao": "B",
+        "potencial": "B",
+        "inspiracao": "The World (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô"
+      }
+    },
+    {
+      "id": "magicians_red",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Magician's Red",
+        "parte_estreia": 3,
+        "poder": "B",
+        "velocidade": "A",
+        "alcance": "B",
+        "durabilidade": "B",
+        "precisao": "C",
+        "potencial": "C",
+        "inspiracao": "The Magician (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô"
+      }
+    },
+    {
+      "id": "hierophant_green",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Hierophant Green",
+        "parte_estreia": 3,
+        "poder": "B",
+        "velocidade": "B",
+        "alcance": "A",
+        "durabilidade": "E",
+        "precisao": "C",
+        "potencial": "C",
+        "inspiracao": "The Hierophant (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô"
+      }
+    },
+    {
+      "id": "silver_chariot",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Silver Chariot",
+        "parte_estreia": 3,
+        "poder": "B",
+        "velocidade": "A",
+        "alcance": "C",
+        "durabilidade": "C",
+        "precisao": "C",
+        "potencial": "C",
+        "inspiracao": "The Chariot (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô",
+        "forma_evoluida": "Silver Chariot Requiem"
+      }
+    },
+    {
+      "id": "hermit_purple",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Hermit Purple",
+        "parte_estreia": 3,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "B",
+        "durabilidade": "C",
+        "precisao": "C",
+        "potencial": "E",
+        "inspiracao": "The Hermit (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô"
+      }
+    },
+    {
+      "id": "the_fool",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "The Fool",
+        "parte_estreia": 3,
+        "poder": "C",
+        "velocidade": "C",
+        "alcance": "C",
+        "durabilidade": "C",
+        "precisao": "C",
+        "potencial": "D",
+        "inspiracao": "The Fool (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô"
+      }
+    },
+    {
+      "id": "cream",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Cream",
+        "parte_estreia": 3,
+        "poder": "A",
+        "velocidade": "B",
+        "alcance": "D",
+        "durabilidade": "C",
+        "precisao": "E",
+        "potencial": "E",
+        "inspiracao": "Cream (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "emperor",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Emperor",
+        "parte_estreia": 3,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "B",
+        "durabilidade": "E",
+        "precisao": "B",
+        "potencial": "E",
+        "inspiracao": "The Emperor (Arcano do Tarô)",
+        "tipo_inspiracao": "tarô"
+      }
+    },
+    {
+      "id": "crazy_diamond",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Crazy Diamond",
+        "parte_estreia": 4,
+        "poder": "A",
+        "velocidade": "A",
+        "alcance": "D",
+        "durabilidade": "B",
+        "precisao": "B",
+        "potencial": "B",
+        "inspiracao": "Shine On You Crazy Diamond (Pink Floyd)",
+        "tipo_inspiracao": "música"
+      }
+    },
+    {
+      "id": "the_hand",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "The Hand",
+        "parte_estreia": 4,
+        "poder": "A",
+        "velocidade": "B",
+        "alcance": "D",
+        "durabilidade": "B",
+        "precisao": "C",
+        "potencial": "E"
+      }
+    },
+    {
+      "id": "killer_queen",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Killer Queen",
+        "parte_estreia": 4,
+        "poder": "A",
+        "velocidade": "B",
+        "alcance": "C",
+        "durabilidade": "B",
+        "precisao": "B",
+        "potencial": "E",
+        "inspiracao": "Killer Queen (Queen)",
+        "tipo_inspiracao": "música"
+      }
+    },
+    {
+      "id": "heavens_door",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Heaven's Door",
+        "parte_estreia": 4,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "C",
+        "durabilidade": "C",
+        "precisao": "C",
+        "potencial": "E",
+        "inspiracao": "Knockin' on Heaven's Door (Bob Dylan)",
+        "tipo_inspiracao": "música"
+      }
+    },
+    {
+      "id": "echoes",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Echoes",
+        "parte_estreia": 4,
+        "poder": "A",
+        "velocidade": "C",
+        "alcance": "D",
+        "durabilidade": "B",
+        "precisao": "C",
+        "potencial": "A",
+        "inspiracao": "Echoes (Pink Floyd)",
+        "tipo_inspiracao": "música",
+        "forma_evoluida": "Echoes Act 2 e Act 3"
+      }
+    },
+    {
+      "id": "love_deluxe",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Love Deluxe",
+        "parte_estreia": 4,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "D",
+        "durabilidade": "E",
+        "precisao": "C",
+        "potencial": "E",
+        "inspiracao": "Love Deluxe (Sade)",
+        "tipo_inspiracao": "álbum"
+      }
+    },
+    {
+      "id": "bad_company",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Bad Company",
+        "parte_estreia": 4,
+        "poder": "B",
+        "velocidade": "C",
+        "alcance": "A",
+        "durabilidade": "E",
+        "precisao": "B",
+        "potencial": "E",
+        "inspiracao": "Bad Company (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "harvest",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Harvest",
+        "parte_estreia": 4,
+        "poder": "E",
+        "velocidade": "C",
+        "alcance": "A",
+        "durabilidade": "E",
+        "precisao": "E",
+        "potencial": "E",
+        "inspiracao": "Harvest (Neil Young)",
+        "tipo_inspiracao": "álbum"
+      }
+    },
+    {
+      "id": "gold_experience",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Gold Experience",
+        "parte_estreia": 5,
+        "poder": "C",
+        "velocidade": "A",
+        "alcance": "C",
+        "durabilidade": "C",
+        "precisao": "B",
+        "potencial": "A",
+        "inspiracao": "The Gold Experience (Prince)",
+        "tipo_inspiracao": "álbum",
+        "forma_evoluida": "Gold Experience Requiem"
+      }
+    },
+    {
+      "id": "sticky_fingers",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Sticky Fingers",
+        "parte_estreia": 5,
+        "poder": "B",
+        "velocidade": "A",
+        "alcance": "D",
+        "durabilidade": "C",
+        "precisao": "B",
+        "potencial": "C",
+        "inspiracao": "Sticky Fingers (The Rolling Stones)",
+        "tipo_inspiracao": "álbum"
+      }
+    },
+    {
+      "id": "sex_pistols",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Sex Pistols",
+        "parte_estreia": 5,
+        "poder": "E",
+        "velocidade": "C",
+        "alcance": "B",
+        "durabilidade": "C",
+        "precisao": "A",
+        "potencial": "E",
+        "inspiracao": "Sex Pistols (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "aerosmith",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Aerosmith",
+        "parte_estreia": 5,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "B",
+        "durabilidade": "E",
+        "precisao": "D",
+        "potencial": "E",
+        "inspiracao": "Aerosmith (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "purple_haze",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Purple Haze",
+        "parte_estreia": 5,
+        "poder": "A",
+        "velocidade": "C",
+        "alcance": "D",
+        "durabilidade": "C",
+        "precisao": "E",
+        "potencial": "E",
+        "inspiracao": "Purple Haze (Jimi Hendrix)",
+        "tipo_inspiracao": "música"
+      }
+    },
+    {
+      "id": "spice_girl",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Spice Girl",
+        "parte_estreia": 5,
+        "poder": "A",
+        "velocidade": "A",
+        "alcance": "E",
+        "durabilidade": "C",
+        "precisao": "E",
+        "potencial": "E",
+        "inspiracao": "Spice Girls (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "moody_blues",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Moody Blues",
+        "parte_estreia": 5,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "C",
+        "durabilidade": "C",
+        "precisao": "D",
+        "potencial": "E",
+        "inspiracao": "The Moody Blues (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "king_crimson",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "King Crimson",
+        "parte_estreia": 5,
+        "poder": "A",
+        "velocidade": "A",
+        "alcance": "E",
+        "durabilidade": "E",
+        "precisao": "B",
+        "potencial": "E",
+        "inspiracao": "King Crimson (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "metallica",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Metallica",
+        "parte_estreia": 5,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "B",
+        "durabilidade": "C",
+        "precisao": "B",
+        "potencial": "C",
+        "inspiracao": "Metallica (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "white_album",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "White Album",
+        "parte_estreia": 5,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "E",
+        "durabilidade": "A",
+        "precisao": "D",
+        "potencial": "E",
+        "inspiracao": "The Beatles (The White Album)",
+        "tipo_inspiracao": "álbum"
+      }
+    },
+    {
+      "id": "stone_free",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Stone Free",
+        "parte_estreia": 6,
+        "poder": "A",
+        "velocidade": "A",
+        "alcance": "D",
+        "durabilidade": "B",
+        "precisao": "B",
+        "potencial": "C",
+        "inspiracao": "Stone Free (Jimi Hendrix)",
+        "tipo_inspiracao": "música"
+      }
+    },
+    {
+      "id": "whitesnake",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Whitesnake",
+        "parte_estreia": 6,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "B",
+        "durabilidade": "C",
+        "precisao": "C",
+        "potencial": "C",
+        "inspiracao": "Whitesnake (banda)",
+        "tipo_inspiracao": "banda",
+        "forma_evoluida": "C-Moon e Made in Heaven"
+      }
+    },
+    {
+      "id": "diver_down",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Diver Down",
+        "parte_estreia": 6,
+        "poder": "A",
+        "velocidade": "B",
+        "alcance": "E",
+        "durabilidade": "B",
+        "precisao": "C",
+        "potencial": "E",
+        "inspiracao": "Diver Down (Van Halen)",
+        "tipo_inspiracao": "álbum"
+      }
+    },
+    {
+      "id": "kiss",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Kiss",
+        "parte_estreia": 6,
+        "poder": "E",
+        "velocidade": "D",
+        "alcance": "B",
+        "durabilidade": "C",
+        "precisao": "B",
+        "potencial": "E",
+        "inspiracao": "Kiss (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "weather_report_stand",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Weather Report",
+        "parte_estreia": 6,
+        "poder": "A",
+        "velocidade": "C",
+        "alcance": "A",
+        "durabilidade": "D",
+        "precisao": "D",
+        "potencial": "E",
+        "inspiracao": "Weather Report (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "foo_fighters_stand",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Foo Fighters",
+        "parte_estreia": 6,
+        "poder": "C",
+        "velocidade": "B",
+        "alcance": "B",
+        "durabilidade": "E",
+        "precisao": "D",
+        "potencial": "E",
+        "inspiracao": "Foo Fighters (banda)",
+        "tipo_inspiracao": "banda"
+      }
+    },
+    {
+      "id": "burning_down_the_house",
+      "tipo": "Stand",
+      "propriedades": {
+        "nome": "Burning Down the House",
+        "parte_estreia": 6,
+        "poder": "E",
+        "velocidade": "E",
+        "alcance": "A",
+        "durabilidade": "E",
+        "precisao": "E",
+        "potencial": "E",
+        "inspiracao": "Burning Down the House (Talking Heads)",
+        "tipo_inspiracao": "música"
+      }
+    },
+    {
+      "id": "manipulacao_do_tempo",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Manipulação do tempo",
+        "descricao": "Parar, apagar ou saltar o tempo."
+      }
+    },
+    {
+      "id": "forca_e_precisao",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Força e precisão",
+        "descricao": "Combate corpo a corpo de força e precisão sobre-humanas."
+      }
+    },
+    {
+      "id": "fogo",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Fogo",
+        "descricao": "Criação e controle de chamas."
+      }
+    },
+    {
+      "id": "projeteis",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Projéteis",
+        "descricao": "Disparo de projéteis ou armamento à distância."
+      }
+    },
+    {
+      "id": "esgrima",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Esgrima",
+        "descricao": "Combate com espada em altíssima velocidade."
+      }
+    },
+    {
+      "id": "adivinhacao",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Adivinhação",
+        "descricao": "Obter informações à distância por imagens, fotos e escrita automática."
+      }
+    },
+    {
+      "id": "restauracao",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Restauração",
+        "descricao": "Reparar objetos e ferimentos, revertendo o dano."
+      }
+    },
+    {
+      "id": "criacao_de_vida",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Criação de vida",
+        "descricao": "Transformar matéria inanimada em seres vivos."
+      }
+    },
+    {
+      "id": "explosao",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Explosão",
+        "descricao": "Transformar objetos em bombas."
+      }
+    },
+    {
+      "id": "apagar_materia",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Apagar matéria",
+        "descricao": "Destruir matéria sem deixar vestígios."
+      }
+    },
+    {
+      "id": "memoria",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Memória",
+        "descricao": "Ler, escrever, remover ou reproduzir memórias e eventos passados."
+      }
+    },
+    {
+      "id": "ziperes",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Zíperes",
+        "descricao": "Abrir zíperes em qualquer superfície."
+      }
+    },
+    {
+      "id": "virus",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Vírus",
+        "descricao": "Liberar um vírus letal."
+      }
+    },
+    {
+      "id": "corpo_em_fios",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Corpo em fios",
+        "descricao": "Desfazer o corpo (ou o Stand) em fios para ataque, defesa e rastreio."
+      }
+    },
+    {
+      "id": "clima",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Clima",
+        "descricao": "Manipular fenômenos climáticos."
+      }
+    },
+    {
+      "id": "gelo",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Gelo",
+        "descricao": "Congelamento e controle de temperatura."
+      }
+    },
+    {
+      "id": "magnetismo",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Magnetismo",
+        "descricao": "Controle de ferro e campos magnéticos."
+      }
+    },
+    {
+      "id": "sons",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Sons",
+        "descricao": "Efeitos, detecção e ataques baseados em som."
+      }
+    },
+    {
+      "id": "cabelo",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Cabelo",
+        "descricao": "Controle do cabelo como extensão do Stand."
+      }
+    },
+    {
+      "id": "duplicacao_por_selos",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Duplicação por selos",
+        "descricao": "Selos adesivos que duplicam objetos."
+      }
+    },
+    {
+      "id": "enxame",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Enxame",
+        "descricao": "Unidades numerosas e autônomas (enxame ou colônia)."
+      }
+    },
+    {
+      "id": "areia",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Areia",
+        "descricao": "Moldar areia como corpo e arma."
+      }
+    },
+    {
+      "id": "amolecimento",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Amolecimento",
+        "descricao": "Tornar objetos moles e elásticos."
+      }
+    },
+    {
+      "id": "armazenamento",
+      "tipo": "Habilidade",
+      "propriedades": {
+        "nome": "Armazenamento",
+        "descricao": "Capturar e guardar objetos e seres em um compartimento."
+      }
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "parte_1",
+      "relacao": "OCORRE_EM",
+      "destino": "inglaterra",
+      "propriedades": {
+        "ano_historia": 1888
+      }
+    },
+    {
+      "origem": "parte_2",
+      "relacao": "OCORRE_EM",
+      "destino": "nova_york",
+      "propriedades": {
+        "ano_historia": 1938
+      }
+    },
+    {
+      "origem": "parte_2",
+      "relacao": "SUCEDE",
+      "destino": "parte_1",
+      "propriedades": {}
+    },
+    {
+      "origem": "parte_3",
+      "relacao": "OCORRE_EM",
+      "destino": "egito",
+      "propriedades": {
+        "ano_historia": 1989
+      }
+    },
+    {
+      "origem": "parte_3",
+      "relacao": "SUCEDE",
+      "destino": "parte_2",
+      "propriedades": {}
+    },
+    {
+      "origem": "parte_4",
+      "relacao": "OCORRE_EM",
+      "destino": "morioh",
+      "propriedades": {
+        "ano_historia": 1999
+      }
+    },
+    {
+      "origem": "parte_4",
+      "relacao": "SUCEDE",
+      "destino": "parte_3",
+      "propriedades": {}
+    },
+    {
+      "origem": "parte_5",
+      "relacao": "OCORRE_EM",
+      "destino": "napoles",
+      "propriedades": {
+        "ano_historia": 2001
+      }
+    },
+    {
+      "origem": "parte_5",
+      "relacao": "SUCEDE",
+      "destino": "parte_4",
+      "propriedades": {}
+    },
+    {
+      "origem": "parte_6",
+      "relacao": "OCORRE_EM",
+      "destino": "prisao_green_dolphin",
+      "propriedades": {
+        "ano_historia": 2012
+      }
+    },
+    {
+      "origem": "parte_6",
+      "relacao": "SUCEDE",
+      "destino": "parte_5",
+      "propriedades": {}
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "PROTAGONISTA_DE",
+      "destino": "parte_1",
+      "propriedades": {}
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "APARECE_EM",
+      "destino": "parte_1",
+      "propriedades": {
+        "papel": "protagonista",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "flashback"
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "PAI_DE",
+      "destino": "george_joestar_ii",
+      "propriedades": {
+        "tipo_vinculo": "biologico"
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "PAI_DE",
+      "destino": "giorno_giovanna",
+      "propriedades": {
+        "tipo_vinculo": "corpo"
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "CONJUGE_DE",
+      "destino": "erina_pendleton",
+      "propriedades": {}
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "erina_pendleton",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "will_zeppeli",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "robert_speedwagon",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "jonathan_joestar",
+      "relacao": "DERROTOU",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 1,
+        "metodo": "Hamon e sacrifício no navio (a cabeça de Dio sobrevive)"
+      }
+    },
+    {
+      "origem": "george_joestar_ii",
+      "relacao": "APARECE_EM",
+      "destino": "parte_1",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "george_joestar_ii",
+      "relacao": "PAI_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "tipo_vinculo": "biologico"
+      }
+    },
+    {
+      "origem": "george_joestar_ii",
+      "relacao": "CONJUGE_DE",
+      "destino": "lisa_lisa",
+      "propriedades": {}
+    },
+    {
+      "origem": "dio_brando",
+      "relacao": "APARECE_EM",
+      "destino": "parte_1",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "dio_brando",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "dio_brando",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "flashback"
+      }
+    },
+    {
+      "origem": "dio_brando",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "flashback"
+      }
+    },
+    {
+      "origem": "dio_brando",
+      "relacao": "PAI_DE",
+      "destino": "giorno_giovanna",
+      "propriedades": {
+        "tipo_vinculo": "biologico"
+      }
+    },
+    {
+      "origem": "dio_brando",
+      "relacao": "USUARIO_DE",
+      "destino": "the_world",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "erina_pendleton",
+      "relacao": "APARECE_EM",
+      "destino": "parte_1",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "erina_pendleton",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "erina_pendleton",
+      "relacao": "MAE_DE",
+      "destino": "george_joestar_ii",
+      "propriedades": {}
+    },
+    {
+      "origem": "will_zeppeli",
+      "relacao": "APARECE_EM",
+      "destino": "parte_1",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "will_zeppeli",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "flashback"
+      }
+    },
+    {
+      "origem": "will_zeppeli",
+      "relacao": "ALIADO_DE",
+      "destino": "robert_speedwagon",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "will_zeppeli",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "will_zeppeli",
+      "relacao": "MENTOR_DE",
+      "destino": "jonathan_joestar",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "robert_speedwagon",
+      "relacao": "APARECE_EM",
+      "destino": "parte_1",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "robert_speedwagon",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "robert_speedwagon",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 1
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "PROTAGONISTA_DE",
+      "destino": "parte_2",
+      "propriedades": {}
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "protagonista",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "PAI_DE",
+      "destino": "holly_kujo",
+      "propriedades": {
+        "tipo_vinculo": "biologico"
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "PAI_DE",
+      "destino": "josuke_higashikata",
+      "propriedades": {
+        "tipo_vinculo": "ilegitimo"
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "CONJUGE_DE",
+      "destino": "suzi_q",
+      "propriedades": {}
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "suzi_q",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "caesar_zeppeli",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "lisa_lisa",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "ALIADO_DE",
+      "destino": "robert_speedwagon",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "INIMIGO_DE",
+      "destino": "kars",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "DERROTOU",
+      "destino": "kars",
+      "propriedades": {
+        "parte": 2,
+        "metodo": "Hamon e erupção do vulcão, que o lança ao espaço"
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "joseph_joestar",
+      "relacao": "USUARIO_DE",
+      "destino": "hermit_purple",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "suzi_q",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "suzi_q",
+      "relacao": "MAE_DE",
+      "destino": "holly_kujo",
+      "propriedades": {}
+    },
+    {
+      "origem": "lisa_lisa",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "lisa_lisa",
+      "relacao": "MAE_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {}
+    },
+    {
+      "origem": "lisa_lisa",
+      "relacao": "MENTOR_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "lisa_lisa",
+      "relacao": "INIMIGO_DE",
+      "destino": "kars",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "lisa_lisa",
+      "relacao": "MENTOR_DE",
+      "destino": "caesar_zeppeli",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "caesar_zeppeli",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "caesar_zeppeli",
+      "relacao": "ALIADO_DE",
+      "destino": "lisa_lisa",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "caesar_zeppeli",
+      "relacao": "INIMIGO_DE",
+      "destino": "kars",
+      "propriedades": {
+        "parte": 2
+      }
+    },
+    {
+      "origem": "kars",
+      "relacao": "APARECE_EM",
+      "destino": "parte_2",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "PROTAGONISTA_DE",
+      "destino": "parte_3",
+      "propriedades": {}
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "protagonista",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "PAI_DE",
+      "destino": "jolyne_cujoh",
+      "propriedades": {
+        "tipo_vinculo": "biologico"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "MENTOR_DE",
+      "destino": "jolyne_cujoh",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "ALIADO_DE",
+      "destino": "noriaki_kakyoin",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "INIMIGO_DE",
+      "destino": "noriaki_kakyoin",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "DERROTOU",
+      "destino": "noriaki_kakyoin",
+      "propriedades": {
+        "parte": 3,
+        "metodo": "Star Platinum remove o botão de carne de Dio"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "ALIADO_DE",
+      "destino": "jean_pierre_polnareff",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "ALIADO_DE",
+      "destino": "muhammad_avdol",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "ALIADO_DE",
+      "destino": "iggy",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "ALIADO_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "DERROTOU",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 3,
+        "metodo": "Star Platinum The World contra The World, no tempo parado"
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "INIMIGO_DE",
+      "destino": "vanilla_ice",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "INIMIGO_DE",
+      "destino": "hol_horse",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "INIMIGO_DE",
+      "destino": "yoshikage_kira",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "MENTOR_DE",
+      "destino": "josuke_higashikata",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "jotaro_kujo",
+      "relacao": "USUARIO_DE",
+      "destino": "star_platinum",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "holly_kujo",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "holly_kujo",
+      "relacao": "MAE_DE",
+      "destino": "jotaro_kujo",
+      "propriedades": {}
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "ALIADO_DE",
+      "destino": "jean_pierre_polnareff",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "ALIADO_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "ALIADO_DE",
+      "destino": "muhammad_avdol",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "ALIADO_DE",
+      "destino": "iggy",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "noriaki_kakyoin",
+      "relacao": "USUARIO_DE",
+      "destino": "hierophant_green",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "ALIADO_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "ALIADO_DE",
+      "destino": "trish_una",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "INIMIGO_DE",
+      "destino": "vanilla_ice",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "DERROTOU",
+      "destino": "vanilla_ice",
+      "propriedades": {
+        "parte": 3,
+        "metodo": "Exposição à luz do sol"
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "INIMIGO_DE",
+      "destino": "hol_horse",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "DERROTOU",
+      "destino": "hol_horse",
+      "propriedades": {
+        "parte": 3,
+        "metodo": "Silver Chariot"
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "INIMIGO_DE",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "jean_pierre_polnareff",
+      "relacao": "USUARIO_DE",
+      "destino": "silver_chariot",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "muhammad_avdol",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "muhammad_avdol",
+      "relacao": "ALIADO_DE",
+      "destino": "jean_pierre_polnareff",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "muhammad_avdol",
+      "relacao": "ALIADO_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "muhammad_avdol",
+      "relacao": "INIMIGO_DE",
+      "destino": "dio_brando",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "muhammad_avdol",
+      "relacao": "INIMIGO_DE",
+      "destino": "vanilla_ice",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "muhammad_avdol",
+      "relacao": "USUARIO_DE",
+      "destino": "magicians_red",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "iggy",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "iggy",
+      "relacao": "ALIADO_DE",
+      "destino": "jean_pierre_polnareff",
+      "propriedades": {
+        "parte": 3
+      }
+    },
+    {
+      "origem": "iggy",
+      "relacao": "USUARIO_DE",
+      "destino": "the_fool",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "vanilla_ice",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "vanilla_ice",
+      "relacao": "USUARIO_DE",
+      "destino": "cream",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "hol_horse",
+      "relacao": "APARECE_EM",
+      "destino": "parte_3",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "hol_horse",
+      "relacao": "USUARIO_DE",
+      "destino": "emperor",
+      "propriedades": {
+        "desde_parte": 3
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "PROTAGONISTA_DE",
+      "destino": "parte_4",
+      "propriedades": {}
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "protagonista",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "okuyasu_nijimura",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "INIMIGO_DE",
+      "destino": "okuyasu_nijimura",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "DERROTOU",
+      "destino": "okuyasu_nijimura",
+      "propriedades": {
+        "parte": 4,
+        "metodo": "Crazy Diamond"
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "koichi_hirose",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "rohan_kishibe",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "INIMIGO_DE",
+      "destino": "rohan_kishibe",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "jotaro_kujo",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "joseph_joestar",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "keicho_nijimura",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "INIMIGO_DE",
+      "destino": "keicho_nijimura",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "shigechi_harada",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "INIMIGO_DE",
+      "destino": "shigechi_harada",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "ALIADO_DE",
+      "destino": "yukako_yamagishi",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "INIMIGO_DE",
+      "destino": "yoshikage_kira",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "DERROTOU",
+      "destino": "yoshikage_kira",
+      "propriedades": {
+        "parte": 4,
+        "metodo": "Crazy Diamond com ajuda do grupo e de Jotaro"
+      }
+    },
+    {
+      "origem": "josuke_higashikata",
+      "relacao": "USUARIO_DE",
+      "destino": "crazy_diamond",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "okuyasu_nijimura",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "okuyasu_nijimura",
+      "relacao": "ALIADO_DE",
+      "destino": "keicho_nijimura",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "okuyasu_nijimura",
+      "relacao": "INIMIGO_DE",
+      "destino": "yoshikage_kira",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "okuyasu_nijimura",
+      "relacao": "USUARIO_DE",
+      "destino": "the_hand",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "rohan_kishibe",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "rohan_kishibe",
+      "relacao": "ALIADO_DE",
+      "destino": "koichi_hirose",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "rohan_kishibe",
+      "relacao": "INIMIGO_DE",
+      "destino": "yoshikage_kira",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "rohan_kishibe",
+      "relacao": "USUARIO_DE",
+      "destino": "heavens_door",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "yoshikage_kira",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "yoshikage_kira",
+      "relacao": "USUARIO_DE",
+      "destino": "killer_queen",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "koichi_hirose",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "koichi_hirose",
+      "relacao": "ALIADO_DE",
+      "destino": "jotaro_kujo",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "koichi_hirose",
+      "relacao": "ALIADO_DE",
+      "destino": "yukako_yamagishi",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "koichi_hirose",
+      "relacao": "INIMIGO_DE",
+      "destino": "yoshikage_kira",
+      "propriedades": {
+        "parte": 4
+      }
+    },
+    {
+      "origem": "koichi_hirose",
+      "relacao": "USUARIO_DE",
+      "destino": "echoes",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "yukako_yamagishi",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "yukako_yamagishi",
+      "relacao": "USUARIO_DE",
+      "destino": "love_deluxe",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "keicho_nijimura",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "keicho_nijimura",
+      "relacao": "USUARIO_DE",
+      "destino": "bad_company",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "shigechi_harada",
+      "relacao": "APARECE_EM",
+      "destino": "parte_4",
+      "propriedades": {
+        "papel": "secundario",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "shigechi_harada",
+      "relacao": "USUARIO_DE",
+      "destino": "harvest",
+      "propriedades": {
+        "desde_parte": 4
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "PROTAGONISTA_DE",
+      "destino": "parte_5",
+      "propriedades": {}
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "protagonista",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "bruno_bucciarati",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "guido_mista",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "narancia_ghirga",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "trish_una",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "leone_abbacchio",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "pannacotta_fugo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "ALIADO_DE",
+      "destino": "jean_pierre_polnareff",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "INIMIGO_DE",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "DERROTOU",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5,
+        "metodo": "Gold Experience Requiem (reinicia a morte em loop)"
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "DERROTOU",
+      "destino": "ghiaccio",
+      "propriedades": {
+        "parte": 5,
+        "metodo": "Gold Experience"
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "DERROTOU",
+      "destino": "risotto_nero",
+      "propriedades": {
+        "parte": 5,
+        "metodo": "Gold Experience"
+      }
+    },
+    {
+      "origem": "giorno_giovanna",
+      "relacao": "USUARIO_DE",
+      "destino": "gold_experience",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "ALIADO_DE",
+      "destino": "leone_abbacchio",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "ALIADO_DE",
+      "destino": "guido_mista",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "ALIADO_DE",
+      "destino": "narancia_ghirga",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "ALIADO_DE",
+      "destino": "pannacotta_fugo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "ALIADO_DE",
+      "destino": "trish_una",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "ALIADO_DE",
+      "destino": "jean_pierre_polnareff",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "INIMIGO_DE",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "MENTOR_DE",
+      "destino": "giorno_giovanna",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "bruno_bucciarati",
+      "relacao": "USUARIO_DE",
+      "destino": "sticky_fingers",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "leone_abbacchio",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "leone_abbacchio",
+      "relacao": "ALIADO_DE",
+      "destino": "guido_mista",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "leone_abbacchio",
+      "relacao": "USUARIO_DE",
+      "destino": "moody_blues",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "guido_mista",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "guido_mista",
+      "relacao": "ALIADO_DE",
+      "destino": "narancia_ghirga",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "guido_mista",
+      "relacao": "INIMIGO_DE",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "guido_mista",
+      "relacao": "USUARIO_DE",
+      "destino": "sex_pistols",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "narancia_ghirga",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "narancia_ghirga",
+      "relacao": "INIMIGO_DE",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "narancia_ghirga",
+      "relacao": "USUARIO_DE",
+      "destino": "aerosmith",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "pannacotta_fugo",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "pannacotta_fugo",
+      "relacao": "USUARIO_DE",
+      "destino": "purple_haze",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "trish_una",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "trish_una",
+      "relacao": "INIMIGO_DE",
+      "destino": "diavolo",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "trish_una",
+      "relacao": "USUARIO_DE",
+      "destino": "spice_girl",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "diavolo",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "diavolo",
+      "relacao": "PAI_DE",
+      "destino": "trish_una",
+      "propriedades": {
+        "tipo_vinculo": "biologico"
+      }
+    },
+    {
+      "origem": "diavolo",
+      "relacao": "USUARIO_DE",
+      "destino": "king_crimson",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "risotto_nero",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "risotto_nero",
+      "relacao": "INIMIGO_DE",
+      "destino": "giorno_giovanna",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "risotto_nero",
+      "relacao": "INIMIGO_DE",
+      "destino": "bruno_bucciarati",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "risotto_nero",
+      "relacao": "USUARIO_DE",
+      "destino": "metallica",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "ghiaccio",
+      "relacao": "APARECE_EM",
+      "destino": "parte_5",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "ghiaccio",
+      "relacao": "INIMIGO_DE",
+      "destino": "bruno_bucciarati",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "ghiaccio",
+      "relacao": "INIMIGO_DE",
+      "destino": "leone_abbacchio",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "ghiaccio",
+      "relacao": "INIMIGO_DE",
+      "destino": "giorno_giovanna",
+      "propriedades": {
+        "parte": 5
+      }
+    },
+    {
+      "origem": "ghiaccio",
+      "relacao": "USUARIO_DE",
+      "destino": "white_album",
+      "propriedades": {
+        "desde_parte": 5
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "PROTAGONISTA_DE",
+      "destino": "parte_6",
+      "propriedades": {}
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "protagonista",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "ALIADO_DE",
+      "destino": "ermes_costello",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "ALIADO_DE",
+      "destino": "narciso_anasui",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "ALIADO_DE",
+      "destino": "weather_report_personagem",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "ALIADO_DE",
+      "destino": "foo_fighters_personagem",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "ALIADO_DE",
+      "destino": "emporio_alnino",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "ALIADO_DE",
+      "destino": "jotaro_kujo",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "jolyne_cujoh",
+      "relacao": "USUARIO_DE",
+      "destino": "stone_free",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "enrico_pucci",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "vilao",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "enrico_pucci",
+      "relacao": "USUARIO_DE",
+      "destino": "whitesnake",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "ermes_costello",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "ermes_costello",
+      "relacao": "ALIADO_DE",
+      "destino": "narciso_anasui",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "ermes_costello",
+      "relacao": "ALIADO_DE",
+      "destino": "weather_report_personagem",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "ermes_costello",
+      "relacao": "ALIADO_DE",
+      "destino": "emporio_alnino",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "ermes_costello",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "ermes_costello",
+      "relacao": "USUARIO_DE",
+      "destino": "kiss",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "narciso_anasui",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "narciso_anasui",
+      "relacao": "ALIADO_DE",
+      "destino": "weather_report_personagem",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "narciso_anasui",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "narciso_anasui",
+      "relacao": "USUARIO_DE",
+      "destino": "diver_down",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "weather_report_personagem",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "weather_report_personagem",
+      "relacao": "ALIADO_DE",
+      "destino": "foo_fighters_personagem",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "weather_report_personagem",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "weather_report_personagem",
+      "relacao": "USUARIO_DE",
+      "destino": "weather_report_stand",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "foo_fighters_personagem",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "foo_fighters_personagem",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "foo_fighters_personagem",
+      "relacao": "USUARIO_DE",
+      "destino": "foo_fighters_stand",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "emporio_alnino",
+      "relacao": "APARECE_EM",
+      "destino": "parte_6",
+      "propriedades": {
+        "papel": "aliado",
+        "presenca": "ativa"
+      }
+    },
+    {
+      "origem": "emporio_alnino",
+      "relacao": "ALIADO_DE",
+      "destino": "foo_fighters_personagem",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "emporio_alnino",
+      "relacao": "INIMIGO_DE",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6
+      }
+    },
+    {
+      "origem": "emporio_alnino",
+      "relacao": "DERROTOU",
+      "destino": "enrico_pucci",
+      "propriedades": {
+        "parte": 6,
+        "metodo": "Faca e Burning Down the House (revela a posição)"
+      }
+    },
+    {
+      "origem": "emporio_alnino",
+      "relacao": "USUARIO_DE",
+      "destino": "burning_down_the_house",
+      "propriedades": {
+        "desde_parte": 6
+      }
+    },
+    {
+      "origem": "star_platinum",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "manipulacao_do_tempo",
+      "propriedades": {}
+    },
+    {
+      "origem": "star_platinum",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "forca_e_precisao",
+      "propriedades": {}
+    },
+    {
+      "origem": "the_world",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "manipulacao_do_tempo",
+      "propriedades": {}
+    },
+    {
+      "origem": "the_world",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "forca_e_precisao",
+      "propriedades": {}
+    },
+    {
+      "origem": "magicians_red",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "fogo",
+      "propriedades": {}
+    },
+    {
+      "origem": "hierophant_green",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "projeteis",
+      "propriedades": {}
+    },
+    {
+      "origem": "silver_chariot",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "esgrima",
+      "propriedades": {}
+    },
+    {
+      "origem": "hermit_purple",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "adivinhacao",
+      "propriedades": {}
+    },
+    {
+      "origem": "the_fool",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "areia",
+      "propriedades": {}
+    },
+    {
+      "origem": "cream",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "apagar_materia",
+      "propriedades": {}
+    },
+    {
+      "origem": "emperor",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "projeteis",
+      "propriedades": {}
+    },
+    {
+      "origem": "crazy_diamond",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "restauracao",
+      "propriedades": {}
+    },
+    {
+      "origem": "crazy_diamond",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "forca_e_precisao",
+      "propriedades": {}
+    },
+    {
+      "origem": "the_hand",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "apagar_materia",
+      "propriedades": {}
+    },
+    {
+      "origem": "killer_queen",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "explosao",
+      "propriedades": {}
+    },
+    {
+      "origem": "heavens_door",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "memoria",
+      "propriedades": {}
+    },
+    {
+      "origem": "echoes",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "sons",
+      "propriedades": {}
+    },
+    {
+      "origem": "love_deluxe",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "corpo_em_fios",
+      "propriedades": {}
+    },
+    {
+      "origem": "love_deluxe",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "cabelo",
+      "propriedades": {}
+    },
+    {
+      "origem": "bad_company",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "projeteis",
+      "propriedades": {}
+    },
+    {
+      "origem": "harvest",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "enxame",
+      "propriedades": {}
+    },
+    {
+      "origem": "gold_experience",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "criacao_de_vida",
+      "propriedades": {}
+    },
+    {
+      "origem": "sticky_fingers",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "ziperes",
+      "propriedades": {}
+    },
+    {
+      "origem": "sex_pistols",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "projeteis",
+      "propriedades": {}
+    },
+    {
+      "origem": "aerosmith",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "projeteis",
+      "propriedades": {}
+    },
+    {
+      "origem": "purple_haze",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "virus",
+      "propriedades": {}
+    },
+    {
+      "origem": "spice_girl",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "amolecimento",
+      "propriedades": {}
+    },
+    {
+      "origem": "moody_blues",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "memoria",
+      "propriedades": {}
+    },
+    {
+      "origem": "king_crimson",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "manipulacao_do_tempo",
+      "propriedades": {}
+    },
+    {
+      "origem": "metallica",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "magnetismo",
+      "propriedades": {}
+    },
+    {
+      "origem": "white_album",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "gelo",
+      "propriedades": {}
+    },
+    {
+      "origem": "stone_free",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "corpo_em_fios",
+      "propriedades": {}
+    },
+    {
+      "origem": "stone_free",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "forca_e_precisao",
+      "propriedades": {}
+    },
+    {
+      "origem": "whitesnake",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "memoria",
+      "propriedades": {}
+    },
+    {
+      "origem": "diver_down",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "armazenamento",
+      "propriedades": {}
+    },
+    {
+      "origem": "kiss",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "duplicacao_por_selos",
+      "propriedades": {}
+    },
+    {
+      "origem": "weather_report_stand",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "clima",
+      "propriedades": {}
+    },
+    {
+      "origem": "foo_fighters_stand",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "enxame",
+      "propriedades": {}
+    },
+    {
+      "origem": "burning_down_the_house",
+      "relacao": "TEM_HABILIDADE",
+      "destino": "sons",
+      "propriedades": {}
+    }
+  ]
+}

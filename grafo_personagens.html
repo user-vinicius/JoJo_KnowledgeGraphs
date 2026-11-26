@@ -1,0 +1,357 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script>function neighbourhoodHighlight(params) {
+  // console.log("in nieghbourhoodhighlight");
+  allNodes = nodes.get({ returnType: "Object" });
+  // originalNodes = JSON.parse(JSON.stringify(allNodes));
+  // if something is selected:
+  if (params.nodes.length > 0) {
+    highlightActive = true;
+    var i, j;
+    var selectedNode = params.nodes[0];
+    var degrees = 2;
+
+    // mark all nodes as hard to read.
+    for (let nodeId in allNodes) {
+      // nodeColors[nodeId] = allNodes[nodeId].color;
+      allNodes[nodeId].color = "rgba(200,200,200,0.5)";
+      if (allNodes[nodeId].hiddenLabel === undefined) {
+        allNodes[nodeId].hiddenLabel = allNodes[nodeId].label;
+        allNodes[nodeId].label = undefined;
+      }
+    }
+    var connectedNodes = network.getConnectedNodes(selectedNode);
+    var allConnectedNodes = [];
+
+    // get the second degree nodes
+    for (i = 1; i < degrees; i++) {
+      for (j = 0; j < connectedNodes.length; j++) {
+        allConnectedNodes = allConnectedNodes.concat(
+          network.getConnectedNodes(connectedNodes[j])
+        );
+      }
+    }
+
+    // all second degree nodes get a different color and their label back
+    for (i = 0; i < allConnectedNodes.length; i++) {
+      // allNodes[allConnectedNodes[i]].color = "pink";
+      allNodes[allConnectedNodes[i]].color = "rgba(150,150,150,0.75)";
+      if (allNodes[allConnectedNodes[i]].hiddenLabel !== undefined) {
+        allNodes[allConnectedNodes[i]].label =
+          allNodes[allConnectedNodes[i]].hiddenLabel;
+        allNodes[allConnectedNodes[i]].hiddenLabel = undefined;
+      }
+    }
+
+    // all first degree nodes get their own color and their label back
+    for (i = 0; i < connectedNodes.length; i++) {
+      // allNodes[connectedNodes[i]].color = undefined;
+      allNodes[connectedNodes[i]].color = nodeColors[connectedNodes[i]];
+      if (allNodes[connectedNodes[i]].hiddenLabel !== undefined) {
+        allNodes[connectedNodes[i]].label =
+          allNodes[connectedNodes[i]].hiddenLabel;
+        allNodes[connectedNodes[i]].hiddenLabel = undefined;
+      }
+    }
+
+    // the main node gets its own color and its label back.
+    // allNodes[selectedNode].color = undefined;
+    allNodes[selectedNode].color = nodeColors[selectedNode];
+    if (allNodes[selectedNode].hiddenLabel !== undefined) {
+      allNodes[selectedNode].label = allNodes[selectedNode].hiddenLabel;
+      allNodes[selectedNode].hiddenLabel = undefined;
+    }
+  } else if (highlightActive === true) {
+    // console.log("highlightActive was true");
+    // reset all nodes
+    for (let nodeId in allNodes) {
+      // allNodes[nodeId].color = "purple";
+      allNodes[nodeId].color = nodeColors[nodeId];
+      // delete allNodes[nodeId].color;
+      if (allNodes[nodeId].hiddenLabel !== undefined) {
+        allNodes[nodeId].label = allNodes[nodeId].hiddenLabel;
+        allNodes[nodeId].hiddenLabel = undefined;
+      }
+    }
+    highlightActive = false;
+  }
+
+  // transform the object into an array
+  var updateArray = [];
+  if (params.nodes.length > 0) {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        // console.log(allNodes[nodeId]);
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  } else {
+    // console.log("Nothing was selected");
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        // console.log(allNodes[nodeId]);
+        // allNodes[nodeId].color = {};
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  }
+}
+
+function filterHighlight(params) {
+  allNodes = nodes.get({ returnType: "Object" });
+  // if something is selected:
+  if (params.nodes.length > 0) {
+    filterActive = true;
+    let selectedNodes = params.nodes;
+
+    // hiding all nodes and saving the label
+    for (let nodeId in allNodes) {
+      allNodes[nodeId].hidden = true;
+      if (allNodes[nodeId].savedLabel === undefined) {
+        allNodes[nodeId].savedLabel = allNodes[nodeId].label;
+        allNodes[nodeId].label = undefined;
+      }
+    }
+
+    for (let i=0; i < selectedNodes.length; i++) {
+      allNodes[selectedNodes[i]].hidden = false;
+      if (allNodes[selectedNodes[i]].savedLabel !== undefined) {
+        allNodes[selectedNodes[i]].label = allNodes[selectedNodes[i]].savedLabel;
+        allNodes[selectedNodes[i]].savedLabel = undefined;
+      }
+    }
+
+  } else if (filterActive === true) {
+    // reset all nodes
+    for (let nodeId in allNodes) {
+      allNodes[nodeId].hidden = false;
+      if (allNodes[nodeId].savedLabel !== undefined) {
+        allNodes[nodeId].label = allNodes[nodeId].savedLabel;
+        allNodes[nodeId].savedLabel = undefined;
+      }
+    }
+    filterActive = false;
+  }
+
+  // transform the object into an array
+  var updateArray = [];
+  if (params.nodes.length > 0) {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  } else {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  }
+}
+
+function selectNode(nodes) {
+  network.selectNodes(nodes);
+  neighbourhoodHighlight({ nodes: nodes });
+  return nodes;
+}
+
+function selectNodes(nodes) {
+  network.selectNodes(nodes);
+  filterHighlight({nodes: nodes});
+  return nodes;
+}
+
+function highlightFilter(filter) {
+  let selectedNodes = []
+  let selectedProp = filter['property']
+  if (filter['item'] === 'node') {
+    let allNodes = nodes.get({ returnType: "Object" });
+    for (let nodeId in allNodes) {
+      if (allNodes[nodeId][selectedProp] && filter['value'].includes((allNodes[nodeId][selectedProp]).toString())) {
+        selectedNodes.push(nodeId)
+      }
+    }
+  }
+  else if (filter['item'] === 'edge'){
+    let allEdges = edges.get({returnType: 'object'});
+    // check if the selected property exists for selected edge and select the nodes connected to the edge
+    for (let edge in allEdges) {
+      if (allEdges[edge][selectedProp] && filter['value'].includes((allEdges[edge][selectedProp]).toString())) {
+        selectedNodes.push(allEdges[edge]['from'])
+        selectedNodes.push(allEdges[edge]['to'])
+      }
+    }
+  }
+  selectNodes(selectedNodes)
+}</script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+            
+            
+            
+            
+            
+
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 900px;
+                 background-color: #111827;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body><div style='position:fixed;top:10px;left:10px;z-index:10;background:#1f2937;color:#f3f4f6;padding:8px 12px;border-radius:8px;font:13px sans-serif'><div><span style='color:#f4a261'>&#9679;</span> Parte</div><div><span style='color:#4cc9f0'>&#9679;</span> Personagem</div><div><span style='color:#c77dff'>&#9679;</span> Stand</div><div><span style='color:#80ed99'>&#9679;</span> Habilidade</div><div><span style='color:#ffd166'>&#9679;</span> Lugar</div></div>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "muhammad_avdol", "label": "Muhammad Avdol", "shape": "dot", "size": 17.348469228349533, "title": "[Personagem]\nnome: Muhammad Avdol\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Avdol, Mohammed Avdol"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "jolyne_cujoh", "label": "Jolyne Cujoh", "shape": "dot", "size": 19.0, "title": "[Personagem]\nnome: Jolyne Cujoh\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: JoJo, Jolyne"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "kars", "label": "Kars", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Kars\nespecie: Homem do Pilar"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "vanilla_ice", "label": "Vanilla Ice", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Vanilla Ice\nespecie: vampiro e usu\u00e1rio de Stand"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "risotto_nero", "label": "Risotto Nero", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Risotto Nero\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Risotto"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "bruno_bucciarati", "label": "Bruno Bucciarati", "shape": "dot", "size": 19.9498743710662, "title": "[Personagem]\nnome: Bruno Bucciarati\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Bucciarati"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "yukako_yamagishi", "label": "Yukako Yamagishi", "shape": "dot", "size": 14.242640687119286, "title": "[Personagem]\nnome: Yukako Yamagishi\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Yukako"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "rohan_kishibe", "label": "Rohan Kishibe", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Rohan Kishibe\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Rohan"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "suzi_q", "label": "Suzi Q", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Suzi Q\nespecie: humano\nnomes_alternativos: Suzie Q"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "robert_speedwagon", "label": "Robert E. O. Speedwagon", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Robert E. O. Speedwagon\nespecie: humano\nnomes_alternativos: Speedwagon"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "jotaro_kujo", "label": "Jotaro Kujo", "shape": "dot", "size": 23.41640786499874, "title": "[Personagem]\nnome: Jotaro Kujo\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: JoJo, Jotaro"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "ghiaccio", "label": "Ghiaccio", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Ghiaccio\nespecie: usu\u00e1rio de Stand"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "shigechi_harada", "label": "Shigechi Harada", "shape": "dot", "size": 14.242640687119286, "title": "[Personagem]\nnome: Shigechi Harada\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Shigechi"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "narancia_ghirga", "label": "Narancia Ghirga", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Narancia Ghirga\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Narancia"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "narciso_anasui", "label": "Narciso Anasui", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Narciso Anasui\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Anasui"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "lisa_lisa", "label": "Lisa Lisa", "shape": "dot", "size": 17.937253933193773, "title": "[Personagem]\nnome: Lisa Lisa\nespecie: usu\u00e1rio de Hamon\nnomes_alternativos: Elizabeth Joestar"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "koichi_hirose", "label": "Koichi Hirose", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Koichi Hirose\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Koichi"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "hol_horse", "label": "Hol Horse", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Hol Horse\nespecie: usu\u00e1rio de Stand"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "will_zeppeli", "label": "Will A. Zeppeli", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Will A. Zeppeli\nespecie: usu\u00e1rio de Hamon\nnomes_alternativos: Zeppeli, Mestre Zeppeli"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "holly_kujo", "label": "Holly Kujo", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Holly Kujo\nespecie: humano"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "trish_una", "label": "Trish Una", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Trish Una\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Trish"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "jean_pierre_polnareff", "label": "Jean Pierre Polnareff", "shape": "dot", "size": 21.224972160321826, "title": "[Personagem]\nnome: Jean Pierre Polnareff\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Polnareff, J. P. Polnareff"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "keicho_nijimura", "label": "Keicho Nijimura", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Keicho Nijimura\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Keicho"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "iggy", "label": "Iggy", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Iggy\nespecie: c\u00e3o usu\u00e1rio de Stand"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "leone_abbacchio", "label": "Leone Abbacchio", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Leone Abbacchio\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Abbacchio"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "giorno_giovanna", "label": "Giorno Giovanna", "shape": "dot", "size": 22.0, "title": "[Personagem]\nnome: Giorno Giovanna\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: JoJo, Gio Gio, Giorno"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "dio_brando", "label": "Dio Brando", "shape": "dot", "size": 19.9498743710662, "title": "[Personagem]\nnome: Dio Brando\nespecie: vampiro\nnomes_alternativos: DIO, Dio"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "enrico_pucci", "label": "Enrico Pucci", "shape": "dot", "size": 18.48528137423857, "title": "[Personagem]\nnome: Enrico Pucci\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Pucci, Padre Pucci"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "okuyasu_nijimura", "label": "Okuyasu Nijimura", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Okuyasu Nijimura\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Okuyasu"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "diavolo", "label": "Diavolo", "shape": "dot", "size": 18.48528137423857, "title": "[Personagem]\nnome: Diavolo\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Doppio, Diavolo/Doppio"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "caesar_zeppeli", "label": "Caesar Anthonio Zeppeli", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Caesar Anthonio Zeppeli\nespecie: usu\u00e1rio de Hamon\nnomes_alternativos: Caesar"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "erina_pendleton", "label": "Erina Pendleton", "shape": "dot", "size": 15.196152422706632, "title": "[Personagem]\nnome: Erina Pendleton\nespecie: humano\nnomes_alternativos: Erina Joestar"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "george_joestar_ii", "label": "George Joestar II", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: George Joestar II\nespecie: humano"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "guido_mista", "label": "Guido Mista", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Guido Mista\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Mista"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "yoshikage_kira", "label": "Yoshikage Kira", "shape": "dot", "size": 17.348469228349533, "title": "[Personagem]\nnome: Yoshikage Kira\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Kira"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "pannacotta_fugo", "label": "Pannacotta Fugo", "shape": "dot", "size": 14.242640687119286, "title": "[Personagem]\nnome: Pannacotta Fugo\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Fugo"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "ermes_costello", "label": "Ermes Costello", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Ermes Costello\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Ermes"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "noriaki_kakyoin", "label": "Noriaki Kakyoin", "shape": "dot", "size": 18.48528137423857, "title": "[Personagem]\nnome: Noriaki Kakyoin\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Kakyoin"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "foo_fighters_personagem", "label": "Foo Fighters", "shape": "dot", "size": 16.0, "title": "[Personagem]\nnome: Foo Fighters\nespecie: col\u00f4nia de pl\u00e2ncton (usu\u00e1rio de Stand)\nnomes_alternativos: F.F., FF"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "emporio_alnino", "label": "Emporio Alnino", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Emporio Alnino\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Emporio"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "weather_report_personagem", "label": "Weather Report", "shape": "dot", "size": 16.70820393249937, "title": "[Personagem]\nnome: Weather Report\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: Domenico Pucci, Weather"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "joseph_joestar", "label": "Joseph Joestar", "shape": "dot", "size": 22.727922061357855, "title": "[Personagem]\nnome: Joseph Joestar\nespecie: usu\u00e1rio de Hamon\nnomes_alternativos: JoJo, Joseph"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "jonathan_joestar", "label": "Jonathan Joestar", "shape": "dot", "size": 19.0, "title": "[Personagem]\nnome: Jonathan Joestar\nespecie: usu\u00e1rio de Hamon\nnomes_alternativos: JoJo, Jonathan"}, {"color": "#4cc9f0", "font": {"color": "#f3f4f6"}, "id": "josuke_higashikata", "label": "Josuke Higashikata", "shape": "dot", "size": 22.36931687685298, "title": "[Personagem]\nnome: Josuke Higashikata\nespecie: usu\u00e1rio de Stand\nnomes_alternativos: JoJo, Josuke"}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "#ef476f", "from": "jonathan_joestar", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027biologico\u0027}", "to": "george_joestar_ii"}, {"arrows": "to", "color": "#ef476f", "from": "jonathan_joestar", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027corpo\u0027}", "to": "giorno_giovanna"}, {"arrows": "", "color": "#ff99c8", "from": "jonathan_joestar", "title": "CONJUGE_DE", "to": "erina_pendleton"}, {"arrows": "", "color": "#06d6a0", "from": "jonathan_joestar", "title": "ALIADO_DE\n{\u0027parte\u0027: 1}", "to": "will_zeppeli"}, {"arrows": "", "color": "#06d6a0", "from": "jonathan_joestar", "title": "ALIADO_DE\n{\u0027parte\u0027: 1}", "to": "robert_speedwagon"}, {"arrows": "", "color": "#e63946", "from": "jonathan_joestar", "title": "INIMIGO_DE\n{\u0027parte\u0027: 1}", "to": "dio_brando"}, {"arrows": "to", "color": "#ef476f", "from": "george_joestar_ii", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027biologico\u0027}", "to": "joseph_joestar"}, {"arrows": "", "color": "#ff99c8", "from": "george_joestar_ii", "title": "CONJUGE_DE", "to": "lisa_lisa"}, {"arrows": "to", "color": "#ef476f", "from": "dio_brando", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027biologico\u0027}", "to": "giorno_giovanna"}, {"arrows": "to", "color": "#ef476f", "from": "erina_pendleton", "title": "MAE_DE", "to": "george_joestar_ii"}, {"arrows": "", "color": "#06d6a0", "from": "will_zeppeli", "title": "ALIADO_DE\n{\u0027parte\u0027: 1}", "to": "robert_speedwagon"}, {"arrows": "", "color": "#e63946", "from": "will_zeppeli", "title": "INIMIGO_DE\n{\u0027parte\u0027: 1}", "to": "dio_brando"}, {"arrows": "", "color": "#e63946", "from": "robert_speedwagon", "title": "INIMIGO_DE\n{\u0027parte\u0027: 1}", "to": "dio_brando"}, {"arrows": "to", "color": "#ef476f", "from": "joseph_joestar", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027biologico\u0027}", "to": "holly_kujo"}, {"arrows": "to", "color": "#ef476f", "from": "joseph_joestar", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027ilegitimo\u0027}", "to": "josuke_higashikata"}, {"arrows": "", "color": "#ff99c8", "from": "joseph_joestar", "title": "CONJUGE_DE", "to": "suzi_q"}, {"arrows": "", "color": "#06d6a0", "from": "joseph_joestar", "title": "ALIADO_DE\n{\u0027parte\u0027: 2}", "to": "caesar_zeppeli"}, {"arrows": "", "color": "#06d6a0", "from": "joseph_joestar", "title": "ALIADO_DE\n{\u0027parte\u0027: 2}", "to": "lisa_lisa"}, {"arrows": "", "color": "#06d6a0", "from": "joseph_joestar", "title": "ALIADO_DE\n{\u0027parte\u0027: 2}", "to": "robert_speedwagon"}, {"arrows": "", "color": "#e63946", "from": "joseph_joestar", "title": "INIMIGO_DE\n{\u0027parte\u0027: 2}", "to": "kars"}, {"arrows": "", "color": "#e63946", "from": "joseph_joestar", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "dio_brando"}, {"arrows": "to", "color": "#ef476f", "from": "suzi_q", "title": "MAE_DE", "to": "holly_kujo"}, {"arrows": "", "color": "#e63946", "from": "lisa_lisa", "title": "INIMIGO_DE\n{\u0027parte\u0027: 2}", "to": "kars"}, {"arrows": "to", "color": "#ffd166", "from": "lisa_lisa", "title": "MENTOR_DE\n{\u0027parte\u0027: 2}", "to": "caesar_zeppeli"}, {"arrows": "", "color": "#e63946", "from": "caesar_zeppeli", "title": "INIMIGO_DE\n{\u0027parte\u0027: 2}", "to": "kars"}, {"arrows": "to", "color": "#ef476f", "from": "jotaro_kujo", "title": "PAI_DE\n{\u0027tipo_vinculo\u0027: \u0027biologico\u0027}", "to": "jolyne_cujoh"}, {"arrows": "", "color": "#06d6a0", "from": "jotaro_kujo", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "noriaki_kakyoin"}, {"arrows": "", "color": "#06d6a0", "from": "jotaro_kujo", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "jean_pierre_polnareff"}, {"arrows": "", "color": "#06d6a0", "from": "jotaro_kujo", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "muhammad_avdol"}, {"arrows": "", "color": "#06d6a0", "from": "jotaro_kujo", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "iggy"}, {"arrows": "", "color": "#06d6a0", "from": "jotaro_kujo", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "joseph_joestar"}, {"arrows": "", "color": "#e63946", "from": "jotaro_kujo", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "dio_brando"}, {"arrows": "", "color": "#e63946", "from": "jotaro_kujo", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "vanilla_ice"}, {"arrows": "", "color": "#e63946", "from": "jotaro_kujo", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "hol_horse"}, {"arrows": "", "color": "#e63946", "from": "jotaro_kujo", "title": "INIMIGO_DE\n{\u0027parte\u0027: 4}", "to": "yoshikage_kira"}, {"arrows": "", "color": "#e63946", "from": "jotaro_kujo", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}, {"arrows": "to", "color": "#ffd166", "from": "jotaro_kujo", "title": "MENTOR_DE\n{\u0027parte\u0027: 4}", "to": "josuke_higashikata"}, {"arrows": "to", "color": "#ef476f", "from": "holly_kujo", "title": "MAE_DE", "to": "jotaro_kujo"}, {"arrows": "", "color": "#06d6a0", "from": "noriaki_kakyoin", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "jean_pierre_polnareff"}, {"arrows": "", "color": "#06d6a0", "from": "noriaki_kakyoin", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "joseph_joestar"}, {"arrows": "", "color": "#06d6a0", "from": "noriaki_kakyoin", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "muhammad_avdol"}, {"arrows": "", "color": "#06d6a0", "from": "noriaki_kakyoin", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "iggy"}, {"arrows": "", "color": "#e63946", "from": "noriaki_kakyoin", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "dio_brando"}, {"arrows": "", "color": "#06d6a0", "from": "jean_pierre_polnareff", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "joseph_joestar"}, {"arrows": "", "color": "#06d6a0", "from": "jean_pierre_polnareff", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "trish_una"}, {"arrows": "", "color": "#e63946", "from": "jean_pierre_polnareff", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "dio_brando"}, {"arrows": "", "color": "#e63946", "from": "jean_pierre_polnareff", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "vanilla_ice"}, {"arrows": "", "color": "#e63946", "from": "jean_pierre_polnareff", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "hol_horse"}, {"arrows": "", "color": "#e63946", "from": "jean_pierre_polnareff", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "diavolo"}, {"arrows": "", "color": "#06d6a0", "from": "muhammad_avdol", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "jean_pierre_polnareff"}, {"arrows": "", "color": "#06d6a0", "from": "muhammad_avdol", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "joseph_joestar"}, {"arrows": "", "color": "#e63946", "from": "muhammad_avdol", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "dio_brando"}, {"arrows": "", "color": "#e63946", "from": "muhammad_avdol", "title": "INIMIGO_DE\n{\u0027parte\u0027: 3}", "to": "vanilla_ice"}, {"arrows": "", "color": "#06d6a0", "from": "iggy", "title": "ALIADO_DE\n{\u0027parte\u0027: 3}", "to": "jean_pierre_polnareff"}, {"arrows": "", "color": "#06d6a0", "from": "josuke_higashikata", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "okuyasu_nijimura"}, {"arrows": "", "color": "#06d6a0", "from": "josuke_higashikata", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "koichi_hirose"}, {"arrows": "", "color": "#06d6a0", "from": "josuke_higashikata", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "rohan_kishibe"}, {"arrows": "", "color": "#06d6a0", "from": "josuke_higashikata", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "keicho_nijimura"}, {"arrows": "", "color": "#06d6a0", "from": "josuke_higashikata", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "shigechi_harada"}, {"arrows": "", "color": "#06d6a0", "from": "josuke_higashikata", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "yukako_yamagishi"}, {"arrows": "", "color": "#e63946", "from": "josuke_higashikata", "title": "INIMIGO_DE\n{\u0027parte\u0027: 4}", "to": "yoshikage_kira"}, {"arrows": "", "color": "#06d6a0", "from": "okuyasu_nijimura", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "keicho_nijimura"}, {"arrows": "", "color": "#e63946", "from": "okuyasu_nijimura", "title": "INIMIGO_DE\n{\u0027parte\u0027: 4}", "to": "yoshikage_kira"}, {"arrows": "", "color": "#06d6a0", "from": "rohan_kishibe", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "koichi_hirose"}, {"arrows": "", "color": "#e63946", "from": "rohan_kishibe", "title": "INIMIGO_DE\n{\u0027parte\u0027: 4}", "to": "yoshikage_kira"}, {"arrows": "", "color": "#06d6a0", "from": "koichi_hirose", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "jotaro_kujo"}, {"arrows": "", "color": "#06d6a0", "from": "koichi_hirose", "title": "ALIADO_DE\n{\u0027parte\u0027: 4}", "to": "yukako_yamagishi"}, {"arrows": "", "color": "#e63946", "from": "koichi_hirose", "title": "INIMIGO_DE\n{\u0027parte\u0027: 4}", "to": "yoshikage_kira"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "bruno_bucciarati"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "guido_mista"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "narancia_ghirga"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "trish_una"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "leone_abbacchio"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "pannacotta_fugo"}, {"arrows": "", "color": "#06d6a0", "from": "giorno_giovanna", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "jean_pierre_polnareff"}, {"arrows": "", "color": "#e63946", "from": "giorno_giovanna", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "diavolo"}, {"arrows": "to", "color": "#ff6b35", "from": "giorno_giovanna", "title": "DERROTOU\n{\u0027parte\u0027: 5, \u0027metodo\u0027: \u0027Gold Experience\u0027}", "to": "ghiaccio"}, {"arrows": "to", "color": "#ff6b35", "from": "giorno_giovanna", "title": "DERROTOU\n{\u0027parte\u0027: 5, \u0027metodo\u0027: \u0027Gold Experience\u0027}", "to": "risotto_nero"}, {"arrows": "", "color": "#06d6a0", "from": "bruno_bucciarati", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "leone_abbacchio"}, {"arrows": "", "color": "#06d6a0", "from": "bruno_bucciarati", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "guido_mista"}, {"arrows": "", "color": "#06d6a0", "from": "bruno_bucciarati", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "narancia_ghirga"}, {"arrows": "", "color": "#06d6a0", "from": "bruno_bucciarati", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "pannacotta_fugo"}, {"arrows": "", "color": "#06d6a0", "from": "bruno_bucciarati", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "trish_una"}, {"arrows": "", "color": "#06d6a0", "from": "bruno_bucciarati", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "jean_pierre_polnareff"}, {"arrows": "", "color": "#e63946", "from": "bruno_bucciarati", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "diavolo"}, {"arrows": "", "color": "#06d6a0", "from": "leone_abbacchio", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "guido_mista"}, {"arrows": "", "color": "#06d6a0", "from": "guido_mista", "title": "ALIADO_DE\n{\u0027parte\u0027: 5}", "to": "narancia_ghirga"}, {"arrows": "", "color": "#e63946", "from": "guido_mista", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "diavolo"}, {"arrows": "", "color": "#e63946", "from": "narancia_ghirga", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "diavolo"}, {"arrows": "", "color": "#e63946", "from": "trish_una", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "diavolo"}, {"arrows": "", "color": "#e63946", "from": "risotto_nero", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "bruno_bucciarati"}, {"arrows": "", "color": "#e63946", "from": "ghiaccio", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "bruno_bucciarati"}, {"arrows": "", "color": "#e63946", "from": "ghiaccio", "title": "INIMIGO_DE\n{\u0027parte\u0027: 5}", "to": "leone_abbacchio"}, {"arrows": "", "color": "#06d6a0", "from": "jolyne_cujoh", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "ermes_costello"}, {"arrows": "", "color": "#06d6a0", "from": "jolyne_cujoh", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "narciso_anasui"}, {"arrows": "", "color": "#06d6a0", "from": "jolyne_cujoh", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "weather_report_personagem"}, {"arrows": "", "color": "#06d6a0", "from": "jolyne_cujoh", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "foo_fighters_personagem"}, {"arrows": "", "color": "#06d6a0", "from": "jolyne_cujoh", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "emporio_alnino"}, {"arrows": "", "color": "#e63946", "from": "jolyne_cujoh", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}, {"arrows": "", "color": "#06d6a0", "from": "ermes_costello", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "narciso_anasui"}, {"arrows": "", "color": "#06d6a0", "from": "ermes_costello", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "weather_report_personagem"}, {"arrows": "", "color": "#06d6a0", "from": "ermes_costello", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "emporio_alnino"}, {"arrows": "", "color": "#e63946", "from": "ermes_costello", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}, {"arrows": "", "color": "#06d6a0", "from": "narciso_anasui", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "weather_report_personagem"}, {"arrows": "", "color": "#e63946", "from": "narciso_anasui", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}, {"arrows": "", "color": "#06d6a0", "from": "weather_report_personagem", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "foo_fighters_personagem"}, {"arrows": "", "color": "#e63946", "from": "weather_report_personagem", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}, {"arrows": "", "color": "#e63946", "from": "foo_fighters_personagem", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}, {"arrows": "", "color": "#06d6a0", "from": "emporio_alnino", "title": "ALIADO_DE\n{\u0027parte\u0027: 6}", "to": "foo_fighters_personagem"}, {"arrows": "", "color": "#e63946", "from": "emporio_alnino", "title": "INIMIGO_DE\n{\u0027parte\u0027: 6}", "to": "enrico_pucci"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "barnesHut": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.25,
+            "damping": 0.09,
+            "gravitationalConstant": -9000,
+            "springConstant": 0.03,
+            "springLength": 140
+        },
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

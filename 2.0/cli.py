@@ -33,6 +33,7 @@ Comandos (ids como jotaro_kujo, star_platinum, hamon):
   buscar <texto>                 busca por nome
   especie <especie>              personagens de uma espécie
   no <id>                        mostra o nó      vizinhos <id> [REL]
+  grau <id>                      nº de ligações do nó (entrada + saída)
   add_no <id> <Tipo> chave=valor ...      (ex.: add_no x Personagem "nome=Fulano" especie=humano)
                                           Tipo com espaço: Outros_Poderes
   add_rel <origem> <REL> <destino> chave=valor ...
@@ -110,6 +111,11 @@ def executar(kg, linha, arquivo_json):
         print(_lista(kg, [r["id"] for r in kg.find_nodes(nome_contem=" ".join(a))]))
     elif cmd == "especie":
         print(_lista(kg, [r["id"] for r in kg.find_nodes("Personagem", especie=" ".join(a))]))
+    elif cmd == "grau":
+        if a[0] not in kg.g:
+            raise GrafoError(f"nó '{a[0]}' não existe")
+        ent, sai = kg.g.in_degree(a[0]), kg.g.out_degree(a[0])
+        print(f"{_nome(kg, a[0])}: grau {kg.g.degree(a[0])} (entrada: {ent}, saída: {sai})")
     elif cmd == "no":
         print(json.dumps(kg.get_node(a[0]), ensure_ascii=False, indent=2))
     elif cmd == "vizinhos":
@@ -151,6 +157,7 @@ def demo(kg):
     print("\n== Tios do Jotaro =="); executar(kg, "tios jotaro_kujo", "")
     print("\n== Caminho Dio -> Jolyne (sem passar por Partes) =="); executar(kg, "caminho dio_brando jolyne_cujoh APARECE_EM,PROTAGONISTA_DE,SUCEDE", "")
     print("\n== Mais conectados =="); executar(kg, "top 8", "")
+    print("\n== Grau do Jotaro =="); executar(kg, "grau jotaro_kujo", "")
     print("\n== Aliados da Parte 5 =="); executar(kg, "parte 5 Aliado", "")
 
 
